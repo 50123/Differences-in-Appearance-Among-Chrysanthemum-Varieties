@@ -1,4 +1,6 @@
-# About Me
+# Differences in Appearance Among Chrysanthemum Varieties
+
+## About Me
 
 海大生科系一年級新生
 
@@ -18,4 +20,8 @@ This small practice dataset contains the names of chrysanthemum varieties and th
 
 ## Results
 
-*(Results to be added)*
+![Figure 1. Variety and Size](figure1.png)
+
+*Figure 1. Variety and Size*
+
+The charts reveal significant performance differences among various chrysanthemum varieties, with size variations exceeding a factor of five.
